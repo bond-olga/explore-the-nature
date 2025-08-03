@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&amp;display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto Mono", monospace;
+}
+
+.hero{
+    /* Высота изображение на весь экран */
+    height: 100vh;
+    background: url(bg.png);
+    /* Фон на весь экран */
+    background-size: cover;
+    color: white;
+    padding: 64px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.hero__description{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero__links{
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+.hero__links a:hover, .hero__btn:hover{
+    opacity: 0.8;
+}
+
+.hero__about{
+    max-width: 800px;
+    /* Выравнивание текста */
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    gap: 32px;
+    font-size: 24px;
+    line-height: 33px;
+}
+
+h1{
+    font-size: 60px;
+    line-height: 76px;
+}
+
+.hero__btn{
+    background: white;
+    color: black;
+    font-size: 22px;
+    /* Толщина шрифта */
+    font-weight: 500;
+    border-radius: 40px;
+    border: none;
+    /* Ширина */
+    width: 256px;
+    /* Высота */
+    height: 66px;
+}
+
+.hero__cards{
+    display: flex;
+    /* Одинаковое расстояние между элементами */
+    justify-content: space-between;
+}
+
+.hero__card{
+    width: 333px;
+    padding-left: 24px;
+    border-left: 6px solid white;
+}
